@@ -1,21 +1,25 @@
 ﻿namespace _4317KTPO.Nabiullin.Lib.LogAn;
 
+/// <summary>Анализ лог. файлов</summary>
 public class LogAnalyzer
 {
-    public bool WasLastFileNameValid { get; set; }
-    
+    IExtensionManager _extensionManager;
+
+    public LogAnalyzer(IExtensionManager extensionManager)
+    {
+        _extensionManager = extensionManager;
+    }
+    ///<summary>Проверка правильности расширения</summary>
     public bool IsValidLogFileName(string fileName)
     {
-        WasLastFileNameValid = false;
-        
-        if(string.IsNullOrEmpty(fileName))
-            throw new ArgumentNullException("Имя файла не было задано");
-        
-        if (!fileName.EndsWith(".SLF",StringComparison.CurrentCultureIgnoreCase))
+        try
+        {
+            return _extensionManager.IsValid(fileName);
+        }
+        catch (Exception e)
+        {
             return false;
+        }
         
-        WasLastFileNameValid = true;
-        
-        return true;
     }
 }

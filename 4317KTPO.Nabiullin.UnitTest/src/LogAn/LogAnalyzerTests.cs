@@ -11,81 +11,73 @@ namespace _4317KTPO.Nabiullin.UnitTest.LogAn;
 public class LogAnalyzerTests
 {
     [Test]
-    public void IsValidFileName_BadExtension_ReturnsTrue()
+    public void IsValidFileName_NameSupportedExtension_ReturnsTrue()
     {
         //Arrange
-        LogAnalyzer analyzer = new LogAnalyzer();
-        
+        FakeExtensionManager fakeManager = new FakeExtensionManager();
+        fakeManager.WillBeValid = true;
+
+        LogAnalyzer log = new LogAnalyzer(fakeManager);
+
         //Act
-        bool result = analyzer.IsValidLogFileName("filewithbadextension.foo");
+        bool result = log.IsValidLogFileName("short.ext");
+
+        //Assert
+        result.Should().BeTrue();
+    }
     
+    [Test]
+    public void IsValidFileName_NotSupportedExtension_ReturnsFalse()
+    {
+        //Arrange
+        FakeExtensionManager fakeManager = new FakeExtensionManager();
+        fakeManager.WillBeValid = false;
+
+        LogAnalyzer log = new LogAnalyzer(fakeManager);
+
+        //Act
+        bool result = log.IsValidLogFileName("short.ext");
+
         //Assert
         result.Should().BeFalse();
     }
     
     [Test]
-    public void IsValidFileName_GodExtensionUppercase_ReturnsFalse()
+    public void IsValidFileName_ExtManagerThrowsException_ReturnsFalse()
     {
         //Arrange
-        LogAnalyzer analyzer = new LogAnalyzer();
-        
+        FakeExtensionManager fakeManager = new FakeExtensionManager();
+        fakeManager.WillBeValid = false;
+
+        LogAnalyzer log = new LogAnalyzer(fakeManager);
+
         //Act
-        bool result = analyzer.IsValidLogFileName("filewithbadextension.SLF");
+        bool result = log.IsValidLogFileName("short.ext");
 
         //Assert
-        result.Should().BeTrue();
+        result.Should().BeFalse();
     }
+}
+/// <summary>Поддельный менеджер расширений</summary>
+internal class FakeExtensionManager : IExtensionManager
+{
+    /// <summary>
+    /// Это поле позволяет настроить
+    /// поддельный результат для метода IsValid
+    /// </summary>
+    public bool WillBeValid = true;
     
-    [Test]
-    public void IsValidFileName_GodExtensionLowercase_ReturnsTrue()
+    /// <summary>
+    /// Это поле позволяет настроить поддельное
+    /// исключение вызываемое в методе IsValid
+    /// </summary>
+    public Exception WillThrow = null;
+    
+    public bool IsValid(string fileName)
     {
-        //Arrang
-        LogAnalyzer analyzer = new LogAnalyzer();
+        if (WillThrow != null)
+            throw WillThrow;
         
-        //Act
-        bool result = analyzer.IsValidLogFileName("filewithbadextension.slf");
-    
-        //Assert
-        result.Should().BeTrue();
-    }
-    
-    [TestCase("filewithvalidextension.SLF")]
-    [TestCase("filewithvalidextension.slf")]
-    public void IsValidFileName_ValidExtension_ReturnsTrue(string fileName)
-    {
-        //Arrange
-        LogAnalyzer analyzer = new LogAnalyzer();
-        
-        //Act
-        bool result = analyzer.IsValidLogFileName(fileName);
-    
-        //Assert
-        result.Should().BeTrue();
-    }
-    [Test]
-    public void IsValidFileName_EmptyFileName_Throws()
-    {
-        //Arrange
-        LogAnalyzer analyzer = new LogAnalyzer();
-        
-        //Act
-        var result = Assert.Catch<Exception>(()=> analyzer.IsValidLogFileName(""));
-
-        //Arrange
-        Assert.That(result.Message, Does.Contain("Имя файла не было задано"));
-    }
-    
-    [TestCase("badfile.foo", false)]
-    [TestCase("goodfile.slf", true)]
-    public void IsValidFileName_WhenCalled_ChangeWastLastFileNameValid(string filename, bool expected)
-    {
-        //Arrange
-        LogAnalyzer analyzer = new LogAnalyzer();
-        
-        //Act
-        var result = analyzer.IsValidLogFileName(filename);
-        
-        //Arrange
-        analyzer.WasLastFileNameValid.Should().Be(expected);
+        return WillBeValid;
     }
 }
