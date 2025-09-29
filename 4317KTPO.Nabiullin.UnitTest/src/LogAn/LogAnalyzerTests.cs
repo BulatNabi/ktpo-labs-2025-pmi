@@ -10,14 +10,22 @@ namespace _4317KTPO.Nabiullin.UnitTest.LogAn;
 [TestFixture]
 public class LogAnalyzerTests
 {
+    [TearDown]
+    public void AfterEachTest()
+    {
+        ExtensionManagerFactory.SetManager(null);
+    }
+    
     [Test]
     public void IsValidFileName_NameSupportedExtension_ReturnsTrue()
     {
         //Arrange
         FakeExtensionManager fakeManager = new FakeExtensionManager();
         fakeManager.WillBeValid = true;
+        //...конфигурируем фабрику для создания поддельных объектов
+        ExtensionManagerFactory.SetManager(fakeManager);
 
-        LogAnalyzer log = new LogAnalyzer(fakeManager);
+        LogAnalyzer log = new LogAnalyzer();
 
         //Act
         bool result = log.IsValidLogFileName("short.ext");
@@ -32,8 +40,10 @@ public class LogAnalyzerTests
         //Arrange
         FakeExtensionManager fakeManager = new FakeExtensionManager();
         fakeManager.WillBeValid = false;
-
-        LogAnalyzer log = new LogAnalyzer(fakeManager);
+        //...конфигурируем фабрику для создания поддельных объектов
+        ExtensionManagerFactory.SetManager(fakeManager);
+        
+        LogAnalyzer log = new LogAnalyzer();
 
         //Act
         bool result = log.IsValidLogFileName("short.ext");
@@ -48,8 +58,10 @@ public class LogAnalyzerTests
         //Arrange
         FakeExtensionManager fakeManager = new FakeExtensionManager();
         fakeManager.WillBeValid = false;
+        //...конфигурируем фабрику для создания поддельных объектов
+        ExtensionManagerFactory.SetManager(fakeManager);
 
-        LogAnalyzer log = new LogAnalyzer(fakeManager);
+        LogAnalyzer log = new LogAnalyzer();
 
         //Act
         bool result = log.IsValidLogFileName("short.ext");

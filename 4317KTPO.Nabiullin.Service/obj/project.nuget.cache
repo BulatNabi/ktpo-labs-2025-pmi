@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pvSX44qyvBU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\булат\\RiderProjects\\4317KTPO.Nabiullin\\4317KTPO.Nabiullin.Service\\4317KTPO.Nabiullin.Service.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\булат\\.nuget\\packages\\fluentassertions\\8.6.0\\fluentassertions.8.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

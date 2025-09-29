@@ -7,6 +7,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4317KTPO.Nabiullin.UnitTest
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4317KTPO.Nabiullin.Lib", "4317KTPO.Nabiullin.Lib\4317KTPO.Nabiullin.Lib.csproj", "{CCCA7DB3-6FB6-4399-86F6-CECBE0B58C7D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4317KTPO.Nabiullin.Service", "4317KTPO.Nabiullin.Service\4317KTPO.Nabiullin.Service.csproj", "{64D0F547-BAC2-4F5D-AF90-1DFB0B8C5EFC}"
+	ProjectSection(ProjectDependencies) = postProject
+		{CCCA7DB3-6FB6-4399-86F6-CECBE0B58C7D} = {CCCA7DB3-6FB6-4399-86F6-CECBE0B58C7D}
+		{A5760FE8-0E02-4520-931D-17931C3B76C1} = {A5760FE8-0E02-4520-931D-17931C3B76C1}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,5 +27,9 @@ Global
 		{CCCA7DB3-6FB6-4399-86F6-CECBE0B58C7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CCCA7DB3-6FB6-4399-86F6-CECBE0B58C7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CCCA7DB3-6FB6-4399-86F6-CECBE0B58C7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64D0F547-BAC2-4F5D-AF90-1DFB0B8C5EFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64D0F547-BAC2-4F5D-AF90-1DFB0B8C5EFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64D0F547-BAC2-4F5D-AF90-1DFB0B8C5EFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64D0F547-BAC2-4F5D-AF90-1DFB0B8C5EFC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
