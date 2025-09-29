@@ -39,7 +39,7 @@ public class LogAnalyzerTests
     [Test]
     public void IsValidFileName_GodExtensionLowercase_ReturnsTrue()
     {
-        //Arrange
+        //Arrang
         LogAnalyzer analyzer = new LogAnalyzer();
         
         //Act
