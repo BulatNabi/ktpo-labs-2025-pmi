@@ -1,0 +1,12 @@
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\bin\Debug\net9.0\4317KTPO.Nabiullin.Lib.deps.json
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\bin\Debug\net9.0\4317KTPO.Nabiullin.Lib.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\bin\Debug\net9.0\4317KTPO.Nabiullin.Lib.pdb
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.AssemblyInfoInputs.cache
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.AssemblyInfo.cs
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.csproj.CoreCompileInputs.cache
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\refint\4317KTPO.Nabiullin.Lib.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.pdb
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\ref\4317KTPO.Nabiullin.Lib.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.csproj.AssemblyReference.cache
