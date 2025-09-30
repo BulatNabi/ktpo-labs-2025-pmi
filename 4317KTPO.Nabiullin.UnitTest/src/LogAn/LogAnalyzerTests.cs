@@ -11,7 +11,7 @@ namespace _4317KTPO.Nabiullin.UnitTest.LogAn;
 public class LogAnalyzerTests
 {
     [Test]
-    public void IsValidFileName_BadExtension_ReturnsTrue()
+    public void IsValidFileName_BadExtension_ReturnsFalse()
     {
         //Arrange
         LogAnalyzer analyzer = new LogAnalyzer();
@@ -24,14 +24,14 @@ public class LogAnalyzerTests
     }
     
     [Test]
-    public void IsValidFileName_GodExtensionUppercase_ReturnsFalse()
+    public void IsValidFileName_GodExtensionUppercase_ReturnsTrue()
     {
         //Arrange
         LogAnalyzer analyzer = new LogAnalyzer();
         
         //Act
         bool result = analyzer.IsValidLogFileName("filewithbadextension.SLF");
-
+    
         //Assert
         result.Should().BeTrue();
     }
@@ -70,7 +70,7 @@ public class LogAnalyzerTests
         
         //Act
         var result = Assert.Catch<Exception>(()=> analyzer.IsValidLogFileName(""));
-
+    
         //Arrange
         Assert.That(result.Message, Does.Contain("Имя файла не было задано"));
     }

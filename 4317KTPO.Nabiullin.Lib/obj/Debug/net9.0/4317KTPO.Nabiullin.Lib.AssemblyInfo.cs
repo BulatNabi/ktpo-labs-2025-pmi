@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("4317KTPO.Nabiullin.Lib")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58f7cc75225ba5f71d1264c9ba6cf9e09b441776")]
 [assembly: System.Reflection.AssemblyProductAttribute("4317KTPO.Nabiullin.Lib")]
 [assembly: System.Reflection.AssemblyTitleAttribute("4317KTPO.Nabiullin.Lib")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
