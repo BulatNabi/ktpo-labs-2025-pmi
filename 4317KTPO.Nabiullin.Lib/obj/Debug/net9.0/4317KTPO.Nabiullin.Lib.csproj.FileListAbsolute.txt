@@ -10,3 +10,4 @@ C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.pdb
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\ref\4317KTPO.Nabiullin.Lib.dll
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.csproj.AssemblyReference.cache
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Lib\obj\Debug\net9.0\4317KTPO.Nabiullin.Lib.sourcelink.json

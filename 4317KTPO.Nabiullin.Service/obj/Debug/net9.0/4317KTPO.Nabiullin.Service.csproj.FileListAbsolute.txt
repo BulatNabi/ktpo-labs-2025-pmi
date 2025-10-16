@@ -17,3 +17,4 @@ C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Service\
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Service\obj\Debug\net9.0\4317KTPO.Nabiullin.Service.pdb
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Service\obj\Debug\net9.0\4317KTPO.Nabiullin.Service.genruntimeconfig.cache
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Service\obj\Debug\net9.0\ref\4317KTPO.Nabiullin.Service.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.Service\obj\Debug\net9.0\4317KTPO.Nabiullin.Service.sourcelink.json
