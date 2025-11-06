@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("4317KTPO.Nabiullin.UnitTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00cce342d09c6bb30fcf1abb1e507d34af4ffad3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41cd3f51835fbb325c55cde8ca78efc3150aed16")]
 [assembly: System.Reflection.AssemblyProductAttribute("4317KTPO.Nabiullin.UnitTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("4317KTPO.Nabiullin.UnitTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

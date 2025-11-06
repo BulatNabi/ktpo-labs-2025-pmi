@@ -112,6 +112,25 @@ public class LogAnalyzerTests
         mockEmailService.LastSubject.Should().BeSameAs("EmailServie error");
         mockEmailService.LastBody.Should().BeSameAs("Это подделка");
     }
+
+    [Test]
+    public void Analyze_WhenAnalyzes_FiredEvent()
+    {
+        //Arrange
+        bool analyzedFired = false;
+        LogAnalyzer log = new LogAnalyzer();
+        log.Analyzed += delegate()
+        {
+            analyzedFired = true;
+        };
+        
+        //Act
+        log.Analyze("validfilename.ext");
+
+        //Assert
+        analyzedFired.Should().BeTrue();
+
+    }
 }
 /// <summary>Поддельный менеджер расширений</summary>
 internal class FakeExtensionManager : IExtensionManager
