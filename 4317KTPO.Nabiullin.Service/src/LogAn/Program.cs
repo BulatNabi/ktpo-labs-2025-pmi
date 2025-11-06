@@ -1,16 +1,13 @@
 ﻿using System.Globalization;
+using _4317KTPO.Nabiullin.Lib.Common;
 using _4317KTPO.Nabiullin.Lib.LogAn;
+using _4317KTPO.Nabiullin.Lib.SampleCommands;
+using _4317KTPO.Nabiullin.Service.WindsorInstallers;
 
-IExtensionManager mng = new FileExtensionManager();
-ExtensionManagerFactory.SetManager(mng);
-LogAnalyzer log = new LogAnalyzer();
+CastleFactory.container.Install(new SampleCommandInstaller(), new ViewInstaller());
 
-string filename1 = "file1.docx";
-string filename2 = "file1.foo";
-string filename3 = "file1.xlsx";
-
-bool result1 = log.IsValidLogFileName(filename1);
-bool result2 = log.IsValidLogFileName(filename2);
-bool result3 = log.IsValidLogFileName(filename3);
-
-Console.WriteLine($"{filename1} - {result1}\n{filename2} - {result2}\n{filename3} - {result3}");
+for (int i = 0; i < 3; i++)
+{
+    ISampleCommand someCommand = CastleFactory.container.Resolve<ISampleCommand>();
+    someCommand.Execute();
+}

@@ -108,3 +108,5 @@ C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.UnitTest
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.UnitTest\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.UnitTest\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
 C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.UnitTest\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.UnitTest\bin\Debug\net9.0\Castle.Windsor.dll
+C:\Users\булат\RiderProjects\4317KTPO.Nabiullin\4317KTPO.Nabiullin.UnitTest\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
